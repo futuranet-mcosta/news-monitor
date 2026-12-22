@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T15:41:17+00:00",
-  "published_at": "2026-12-22T15:41:44.960670+00:00",
-  "state_tag": "monitor-state-20261222T154134Z-51097626543-1",
-  "html_sha256": "3fd1cc0cc0afda3ab1de8fb522fd4688503fa8c9cd23179ee7b50b1f408bec0d",
+  "updated_at": "2026-12-22T15:53:03+00:00",
+  "published_at": "2026-12-22T15:54:05.222550+00:00",
+  "state_tag": "monitor-state-20261222T155352Z-51099984916-1",
+  "html_sha256": "9b3f4a83dc53515148ab3c04c826d1efe090b1b26c07725761a3d6f71b476f3c",
   "publication_verified": true,
-  "articles": 38581,
-  "new_articles": 3,
+  "articles": 38692,
+  "new_articles": 111,
   "sources_total": 61,
-  "sources_successful": 57,
-  "sources_failed": 4
+  "sources_successful": 59,
+  "sources_failed": 2
 }
